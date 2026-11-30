@@ -28,4 +28,6 @@ Two decisions came out of the reading. The tolerance stays at one part in 10¹²
 
 Each relation needs a source that says why it holds. For the cup, the quart and the fluid ounce that source is NIST Handbook 44, Appendix C. I read that appendix on 28 November for single factors, not for these rows, so they are marked "to read" in the note. Every source in the note was read as a summary from a fetch tool, not as a page.
 
+*Added later on 30 November: the Handbook 44 rows were read the same afternoon, at the owner's request. Appendix C defines the US cup as 8 fluid ounces and the tablespoon as half a fluid ounce, both exactly (pp. C-25, C-26), so one cup is sixteen tablespoons; the 15 mL printed beside the tablespoon is marked there as a rounding. The note now lists every row with its page.*
+
 Note: [self-consistency, prior art](https://github.com/slovo-lab/measure/blob/main/docs/2026-11-30-self-consistency-prior-art.md). The round's announcement: [1 December](https://github.com/slovo-lab/measure/blob/main/rounds/2026-12/announcement.md).
