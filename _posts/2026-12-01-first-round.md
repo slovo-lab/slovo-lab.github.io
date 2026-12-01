@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The first round: 344 answers, one failure, and the same answers twice"
-date: 2026-12-01 10:40:00 +0100
+date: 2026-12-01 10:30:00 +0100
 lang: en
 permalink: /2026/12/01/first-round/
 ---
