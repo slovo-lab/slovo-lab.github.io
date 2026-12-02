@@ -32,3 +32,5 @@ They also agree with round 0, the run of 24 November: the same versions, the sam
 ## What comes next
 
 The raw results are published now in [`rounds/2026-12/`](https://github.com/slovo-lab/measure/tree/main/rounds/2026-12). The written report, in English and Russian, is in a [pull request](https://github.com/slovo-lab/measure/pull/65) for the lab's owner to read first, as agreed; it goes on the site by Friday 4 December.
+
+*Added 2 December 2026: the owner has read the written report and it is now published: [Round of 1 December 2026: report](/measure/round-2026-12/).*
