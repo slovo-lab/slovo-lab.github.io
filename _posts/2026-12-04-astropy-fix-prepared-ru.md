@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Три строки для astropy: исправление написано, проверено и пока не отправлено"
-date: 2026-12-04 10:40:00 +0100
+date: 2026-12-04 10:30:00 +0100
 lang: ru
 permalink: /ru/2026/12/04/astropy-fix-prepared/
 ---
